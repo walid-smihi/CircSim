@@ -1,0 +1,8 @@
+obj/
+bin/
+build/
+host/host
+host/*.ppm
+host/s_*.png
+host/t_*.png
+host/sheet*.png
