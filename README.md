@@ -23,7 +23,7 @@ On dessine le circuit à l'écran (résistances, sources continues, GBF, sources
 
 Prérequis : OS 5.5 ou plus récent avec [arTIfiCE](https://yvantt.github.io/arTIfiCE/), et les [bibliothèques C du CE](https://github.com/CE-Programming/libraries/releases) (clibs).
 
-1. Compiler (voir plus bas) ou récupérer les trois fichiers d'une release : `CIRCSIM.8xp`, `CIRCSIM.8xp.0.8xv`, `CIRCSIM.8xp.1.8xv`.
+1. Compiler (voir plus bas) ou récupérer les trois fichiers de la [dernière release](https://github.com/walid-smihi/CircSim/releases/latest) : `CIRCSIM.8xp`, `CIRCSIM.8xp.0.8xv`, `CIRCSIM.8xp.1.8xv`.
 2. Les envoyer avec TI Connect CE ou WebTILP. Les deux AppVars se rangent en archive ; seul le lanceur (moins de 1 Ko) reste en RAM.
 3. Lancer arTIfiCE, puis choisir `CIRCSIM`.
 
@@ -65,3 +65,7 @@ make -f host.mk build/host # banc d'essai de l'interface
 - Calculs en flottants 32 bits (environ 7 chiffres significatifs).
 - AOP idéal (gain de 10⁵), sans saturation.
 - Pas encore de transistors ni de diodes.
+
+## Licence
+
+MIT, voir [LICENSE](LICENSE).
